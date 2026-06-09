@@ -1,0 +1,20 @@
+package Interface.Demo3;
+
+public class BasketballSporter extends Sporter {
+
+    public BasketballSporter() {
+    }
+
+    public BasketballSporter(String name, int age) {
+        super(name, age);
+    }
+
+    @Override
+    public void study() {
+        System.out.println("basketball sporter study");
+        
+    }
+    
+    
+    
+}

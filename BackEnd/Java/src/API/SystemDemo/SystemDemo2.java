@@ -1,0 +1,54 @@
+package API.SystemDemo;
+
+public class SystemDemo2 {
+    public static void main(String[] args) {
+        // 
+        Student s1 = new Student("tom", 20);
+        Student s2 = new Student("may", 30);
+        Student s3 = new Student("sai", 10);
+        
+        Student[] arr1 = {s1,s2,s3};
+
+        // Student[] arr2 = new Student[3];
+        Person[] arr2 = new Person[3];
+
+        System.arraycopy(arr1, 0, arr2, 0, arr1.length);
+        for (int i = 0; i < arr2.length; i++) {
+            // Student stu = arr2[i];
+            Student stu = (Student) arr2[i];
+            System.out.println(stu.getName() + ", " + stu.getAge());
+        }
+    }
+}
+class Person{
+    private String name;
+    private int age;
+    public Person() {
+    }
+    public Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
+    public int getAge() {
+        return age;
+    }
+    public void setAge(int age) {
+        this.age = age;
+    }
+}
+class Student extends Person{
+
+    public Student() {
+    }
+
+    public Student(String name, int age) {
+        super(name, age);
+    }
+    
+}
