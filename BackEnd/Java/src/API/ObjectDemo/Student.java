@@ -5,6 +5,12 @@ public class Student implements Cloneable {
     private int age;
     public Student() {
     }
+    public Student(String str) {
+        // 給StreamDemo4.java用的引用构造方法
+        String[] arr = str.split(",");
+        this.name = arr[0];
+        this.age = Integer.parseInt(arr[1]);
+    }
     public Student(String name, int age) {
         this.name = name;
         this.age = age;
